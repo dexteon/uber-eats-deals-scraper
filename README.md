@@ -8,7 +8,7 @@ A Node.js and Puppeteer tool that loads the UberEats feed for your address, visi
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/your-username/uber-eats-deals-scraper.git
+git clone https://github.com/dexteon/uber-eats-deals-scraper.git
 cd uber-eats-deals-scraper
 npm install
 
